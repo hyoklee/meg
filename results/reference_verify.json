@@ -1,0 +1,1319 @@
+{
+  "inventory_summary": {
+    "total_files": 156,
+    "total_bytes": 63403431923,
+    "total_gb": 63.403,
+    "total_gib": 59.049,
+    "file_counts_by_group": {
+      "derivatives/models": 2,
+      "derivatives/neo": 3,
+      "derivatives/preproc": 85,
+      "derivatives/serialised": 3,
+      "root": 5,
+      "sub-0": 58
+    },
+    "bytes_by_group": {
+      "derivatives/models": 626784130,
+      "derivatives/neo": 86212,
+      "derivatives/preproc": 34910960532,
+      "derivatives/serialised": 3672112686,
+      "root": 11633,
+      "sub-0": 24193476730
+    },
+    "apple_double_files": [
+      {
+        "path": "sub-0/ses-3/meg/._sub-0_ses-3_task-MegNIST_run-2_events.tsv",
+        "size": 4096
+      }
+    ],
+    "model_checkpoints": [
+      {
+        "path": "derivatives/models/best_model_seed43.pth",
+        "size": 313392065
+      },
+      {
+        "path": "derivatives/models/best_model_seed47.pth",
+        "size": 313392065
+      }
+    ],
+    "serialised_files": [
+      {
+        "path": "derivatives/serialised/test.h5",
+        "size": 306025562
+      },
+      {
+        "path": "derivatives/serialised/train.h5",
+        "size": 3060061562
+      },
+      {
+        "path": "derivatives/serialised/val.h5",
+        "size": 306025562
+      }
+    ]
+  },
+  "dataset_description": {
+    "Name": "MegNIST",
+    "BIDSVersion": "1.7.0",
+    "DatasetType": "raw",
+    "Authors": [
+      "Teyun Kwon",
+      "Pratik Somaiya",
+      "Gereon Elvers",
+      "Francesco Mantegna",
+      "Anna Camera",
+      "Sven Braeutigam",
+      "Mark Woolrich",
+      "Oiwi Parker Jones"
+    ],
+    "License": "CC-BY-NC-4.0"
+  },
+  "participants_tsv": [
+    "\ufeffparticipant_id\tage\tsex\thand\tweight\theight",
+    "sub-0\tn/a\tn/a\tn/a\tn/a\tn/a"
+  ],
+  "sensor_xyz_count": 306,
+  "runs": [
+    {
+      "session": "1",
+      "run": "1",
+      "recording_duration_s": 1551.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 0,
+      "trigger_channels": 1,
+      "channel_tsv_total": 322,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG1412",
+          "MEG1413"
+        ],
+        "flat": [],
+        "all": [
+          "MEG1412",
+          "MEG1413"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/instructions": 2,
+        "event/rest": 1010
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/zero",
+          "gap_s": 0.496
+        },
+        {
+          "trial_index": 63,
+          "trial_type": "button",
+          "gap_s": 0.724
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/three",
+          "gap_s": 0.5
+        }
+      ],
+      "headpos_rows": 1541
+    },
+    {
+      "session": "1",
+      "run": "2",
+      "recording_duration_s": 1545.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 0,
+      "trigger_channels": 1,
+      "channel_tsv_total": 322,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG1412",
+          "MEG1413"
+        ],
+        "flat": [],
+        "all": [
+          "MEG1412",
+          "MEG1413"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/instructions": 1,
+        "event/rest": 1010
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/two",
+          "gap_s": 0.54
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/four",
+          "gap_s": 0.544
+        }
+      ],
+      "headpos_rows": 1537
+    },
+    {
+      "session": "1",
+      "run": "3",
+      "recording_duration_s": 1675.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 0,
+      "trigger_channels": 1,
+      "channel_tsv_total": 322,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG1412",
+          "MEG1413"
+        ],
+        "flat": [],
+        "all": [
+          "MEG1412",
+          "MEG1413"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/rest": 1010,
+        "event/thanks": 1
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/zero",
+          "gap_s": 0.46
+        }
+      ],
+      "headpos_rows": 1668
+    },
+    {
+      "session": "2",
+      "run": "1",
+      "recording_duration_s": 1565.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 1,
+      "trigger_channels": 1,
+      "channel_tsv_total": 323,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EMG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG1443"
+        ],
+        "flat": [],
+        "all": [
+          "MEG1443"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/instructions": 2,
+        "event/rest": 1010
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/five",
+          "gap_s": 0.508
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/eight",
+          "gap_s": 0.448
+        }
+      ],
+      "headpos_rows": 1555
+    },
+    {
+      "session": "2",
+      "run": "2",
+      "recording_duration_s": 1544.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 1,
+      "trigger_channels": 1,
+      "channel_tsv_total": 323,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EMG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG1443"
+        ],
+        "flat": [],
+        "all": [
+          "MEG1443"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/instructions": 1,
+        "event/rest": 1010
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/four",
+          "gap_s": 0.516
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/zero",
+          "gap_s": 0.5
+        }
+      ],
+      "headpos_rows": 1536
+    },
+    {
+      "session": "2",
+      "run": "3",
+      "recording_duration_s": 1538.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 1,
+      "trigger_channels": 1,
+      "channel_tsv_total": 323,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EMG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG0921",
+          "MEG0922",
+          "MEG1443"
+        ],
+        "flat": [],
+        "all": [
+          "MEG0921",
+          "MEG0922",
+          "MEG1443"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/rest": 1010,
+        "event/thanks": 1
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/five",
+          "gap_s": 0.46
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/two",
+          "gap_s": 0.512
+        }
+      ],
+      "headpos_rows": 1528
+    },
+    {
+      "session": "3",
+      "run": "1",
+      "recording_duration_s": 1547.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 0,
+      "trigger_channels": 1,
+      "channel_tsv_total": 322,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG0922",
+          "MEG1443",
+          "MEG2211"
+        ],
+        "flat": [],
+        "all": [
+          "MEG0922",
+          "MEG1443",
+          "MEG2211"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/instructions": 2,
+        "event/rest": 1010
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/zero",
+          "gap_s": 0.5
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/five",
+          "gap_s": 0.484
+        }
+      ],
+      "headpos_rows": 1538
+    },
+    {
+      "session": "3",
+      "run": "2",
+      "recording_duration_s": 1532.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 0,
+      "trigger_channels": 1,
+      "channel_tsv_total": 322,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG0922",
+          "MEG1443"
+        ],
+        "flat": [],
+        "all": [
+          "MEG0922",
+          "MEG1443"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/instructions": 1,
+        "event/rest": 1010
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/nine",
+          "gap_s": 0.508
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/five",
+          "gap_s": 0.524
+        }
+      ],
+      "headpos_rows": 1524
+    },
+    {
+      "session": "3",
+      "run": "3",
+      "recording_duration_s": 1530.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 0,
+      "trigger_channels": 1,
+      "channel_tsv_total": 322,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG0821",
+          "MEG0922",
+          "MEG1443",
+          "MEG2011"
+        ],
+        "flat": [],
+        "all": [
+          "MEG0821",
+          "MEG0922",
+          "MEG1443",
+          "MEG2011"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/rest": 1010,
+        "event/thanks": 1
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/one",
+          "gap_s": 0.396
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/three",
+          "gap_s": 0.524
+        }
+      ],
+      "headpos_rows": 1525
+    },
+    {
+      "session": "4",
+      "run": "1",
+      "recording_duration_s": 1586.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 0,
+      "trigger_channels": 1,
+      "channel_tsv_total": 322,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG0911",
+          "MEG0912",
+          "MEG0921",
+          "MEG0922",
+          "MEG0923"
+        ],
+        "flat": [],
+        "all": [
+          "MEG0911",
+          "MEG0912",
+          "MEG0921",
+          "MEG0922",
+          "MEG0923"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/instructions": 2,
+        "event/rest": 1010
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/eight",
+          "gap_s": 0.48
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/four",
+          "gap_s": 0.488
+        }
+      ],
+      "headpos_rows": 1578
+    },
+    {
+      "session": "4",
+      "run": "2",
+      "recording_duration_s": 1542.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 0,
+      "trigger_channels": 1,
+      "channel_tsv_total": 322,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG0911",
+          "MEG0912",
+          "MEG0913",
+          "MEG0921",
+          "MEG0922",
+          "MEG0923"
+        ],
+        "flat": [],
+        "all": [
+          "MEG0911",
+          "MEG0912",
+          "MEG0913",
+          "MEG0921",
+          "MEG0922",
+          "MEG0923"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/instructions": 1,
+        "event/rest": 1010
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "digit/zero",
+          "gap_s": 0.52
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/five",
+          "gap_s": 0.54
+        }
+      ],
+      "headpos_rows": 1534
+    },
+    {
+      "session": "4",
+      "run": "3",
+      "recording_duration_s": 1538.999,
+      "sampling_frequency_hz": 1000.0,
+      "power_line_hz": 50.0,
+      "head_coil_frequencies_hz": [
+        295.0,
+        307.0,
+        314.0,
+        321.0,
+        328.0
+      ],
+      "meg_channels": 306,
+      "eog_channels": 2,
+      "ecg_channels": 1,
+      "emg_channels": 0,
+      "trigger_channels": 1,
+      "channel_tsv_total": 322,
+      "channel_tsv_types": {
+        "ECG": 1,
+        "EOG": 2,
+        "MEGGRADPLANAR": 204,
+        "MEGMAG": 102,
+        "MEGOTHER": 12,
+        "TRIG": 1
+      },
+      "bad_channels": {
+        "noisy": [
+          "MEG0911",
+          "MEG0912",
+          "MEG0913",
+          "MEG0921",
+          "MEG0922",
+          "MEG0923"
+        ],
+        "flat": [],
+        "all": [
+          "MEG0911",
+          "MEG0912",
+          "MEG0913",
+          "MEG0921",
+          "MEG0922",
+          "MEG0923"
+        ]
+      },
+      "event_counts": {
+        "button": 10,
+        "digit/eight": 100,
+        "digit/five": 100,
+        "digit/four": 100,
+        "digit/nine": 100,
+        "digit/one": 100,
+        "digit/seven": 100,
+        "digit/six": 100,
+        "digit/three": 100,
+        "digit/two": 100,
+        "digit/zero": 100,
+        "event/rest": 1010,
+        "event/thanks": 1
+      },
+      "digit_trial_count": 1000,
+      "button_trial_count": 10,
+      "stimulus_to_next_anomalies": [
+        {
+          "trial_index": 0,
+          "trial_type": "button",
+          "gap_s": 0.484
+        },
+        {
+          "trial_index": 505,
+          "trial_type": "digit/eight",
+          "gap_s": 0.532
+        }
+      ],
+      "headpos_rows": 1528
+    }
+  ],
+  "paper_artifacts": {
+    "all_architectures": {
+      "architectures": [
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048
+      ],
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "best_architecture": 1024,
+      "best_seed": 47,
+      "selected_val_acc": 27.1,
+      "selected_test_acc": 22.6,
+      "by_hidden_size": {
+        "32": {
+          "n_train": 10,
+          "n_val": 10,
+          "n_test": 10,
+          "train_mean": 89.416,
+          "val_mean": 26.1,
+          "val_pstdev": 0.8295,
+          "val_stdev": 0.8743,
+          "test_mean": 21.32,
+          "test_pstdev": 0.9174,
+          "test_stdev": 0.967,
+          "val_values": [
+            25.3,
+            24.5,
+            27.4,
+            27.1,
+            26.5,
+            26.7,
+            25.5,
+            26.0,
+            25.8,
+            26.2
+          ],
+          "test_values": [
+            20.8,
+            21.2,
+            22.4,
+            23.0,
+            20.7,
+            22.0,
+            20.5,
+            21.9,
+            20.8,
+            19.9
+          ]
+        },
+        "64": {
+          "n_train": 10,
+          "n_val": 10,
+          "n_test": 10,
+          "train_mean": 90.345,
+          "val_mean": 25.9,
+          "val_pstdev": 0.6603,
+          "val_stdev": 0.696,
+          "test_mean": 21.79,
+          "test_pstdev": 1.5934,
+          "test_stdev": 1.6796,
+          "val_values": [
+            25.2,
+            25.8,
+            25.8,
+            26.3,
+            26.2,
+            24.6,
+            26.5,
+            25.4,
+            26.2,
+            27.0
+          ],
+          "test_values": [
+            20.9,
+            24.4,
+            23.2,
+            23.9,
+            19.9,
+            19.6,
+            20.9,
+            21.1,
+            21.1,
+            22.9
+          ]
+        },
+        "128": {
+          "n_train": 10,
+          "n_val": 10,
+          "n_test": 10,
+          "train_mean": 89.603,
+          "val_mean": 25.64,
+          "val_pstdev": 0.7378,
+          "val_stdev": 0.7777,
+          "test_mean": 21.72,
+          "test_pstdev": 1.5555,
+          "test_stdev": 1.6396,
+          "val_values": [
+            25.2,
+            24.7,
+            25.8,
+            26.7,
+            26.1,
+            26.9,
+            25.1,
+            24.8,
+            26.0,
+            25.1
+          ],
+          "test_values": [
+            19.8,
+            19.3,
+            20.2,
+            22.4,
+            21.4,
+            21.8,
+            23.8,
+            22.6,
+            24.3,
+            21.6
+          ]
+        },
+        "256": {
+          "n_train": 10,
+          "n_val": 10,
+          "n_test": 10,
+          "train_mean": 92.982,
+          "val_mean": 26.38,
+          "val_pstdev": 0.7026,
+          "val_stdev": 0.7406,
+          "test_mean": 22.34,
+          "test_pstdev": 1.0171,
+          "test_stdev": 1.0721,
+          "val_values": [
+            25.7,
+            27.9,
+            26.2,
+            27.0,
+            26.7,
+            25.9,
+            26.3,
+            26.5,
+            26.4,
+            25.2
+          ],
+          "test_values": [
+            22.2,
+            21.8,
+            21.8,
+            24.5,
+            23.5,
+            22.9,
+            21.9,
+            21.9,
+            22.3,
+            20.6
+          ]
+        },
+        "512": {
+          "n_train": 10,
+          "n_val": 10,
+          "n_test": 10,
+          "train_mean": 92.957,
+          "val_mean": 26.64,
+          "val_pstdev": 0.7255,
+          "val_stdev": 0.7648,
+          "test_mean": 22.64,
+          "test_pstdev": 0.7787,
+          "test_stdev": 0.8208,
+          "val_values": [
+            27.8,
+            25.2,
+            26.6,
+            27.1,
+            25.6,
+            26.8,
+            27.3,
+            26.6,
+            26.5,
+            26.9
+          ],
+          "test_values": [
+            22.1,
+            23.6,
+            22.8,
+            21.9,
+            23.2,
+            24.2,
+            22.3,
+            22.4,
+            22.4,
+            21.5
+          ]
+        },
+        "1024": {
+          "n_train": 10,
+          "n_val": 10,
+          "n_test": 10,
+          "train_mean": 93.398,
+          "val_mean": 26.8,
+          "val_pstdev": 0.7376,
+          "val_stdev": 0.7775,
+          "test_mean": 22.57,
+          "test_pstdev": 0.7349,
+          "test_stdev": 0.7747,
+          "val_values": [
+            25.4,
+            27.6,
+            26.8,
+            26.8,
+            25.6,
+            27.1,
+            27.1,
+            27.5,
+            27.6,
+            26.5
+          ],
+          "test_values": [
+            24.0,
+            21.2,
+            22.7,
+            23.1,
+            22.3,
+            22.6,
+            23.3,
+            22.1,
+            22.0,
+            22.4
+          ]
+        },
+        "2048": {
+          "n_train": 2,
+          "n_val": 10,
+          "n_test": 10,
+          "train_mean": 92.955,
+          "val_mean": 26.39,
+          "val_pstdev": 0.5924,
+          "val_stdev": 0.6244,
+          "test_mean": 22.48,
+          "test_pstdev": 1.322,
+          "test_stdev": 1.3935,
+          "val_values": [
+            26.5,
+            26.0,
+            26.1,
+            26.7,
+            26.8,
+            26.2,
+            25.6,
+            25.8,
+            26.4,
+            27.8
+          ],
+          "test_values": [
+            23.9,
+            22.0,
+            21.5,
+            22.9,
+            22.8,
+            20.0,
+            24.7,
+            23.7,
+            21.5,
+            21.8
+          ]
+        }
+      }
+    },
+    "pfi_npz": {
+      "time_ms": {
+        "shape": [
+          250
+        ],
+        "dtype": "<i8",
+        "min": 0.0,
+        "max": 996.0,
+        "first": 0.0,
+        "last": 996.0
+      },
+      "importance_mean": {
+        "shape": [
+          250
+        ],
+        "dtype": "<f8",
+        "min": -1.620000000000001,
+        "max": 4.670000000000002,
+        "first": 0.14000000000000057,
+        "last": -0.3099999999999987
+      },
+      "importance_std": {
+        "shape": [
+          250
+        ],
+        "dtype": "<f8",
+        "min": 0.17916472867168942,
+        "max": 0.8248636250920512,
+        "first": 0.23748684174075832,
+        "last": 0.4011234224026318
+      },
+      "pvalues": {
+        "shape": [
+          250
+        ],
+        "dtype": "<f8",
+        "min": 6.4351208684488695e-12,
+        "max": 0.9999999506030011,
+        "first": 0.05538246078488259,
+        "last": 0.9772007461035481
+      },
+      "sig_mask": {
+        "shape": [
+          250
+        ],
+        "dtype": "|u1"
+      },
+      "baseline_acc": {
+        "shape": [
+          1
+        ],
+        "dtype": "<f8",
+        "values": [
+          22.6
+        ]
+      },
+      "window_size_ms": {
+        "shape": [
+          1
+        ],
+        "dtype": "<i8",
+        "values": [
+          100
+        ]
+      },
+      "n_repeats": {
+        "shape": [
+          1
+        ],
+        "dtype": "<i8",
+        "values": [
+          10
+        ]
+      },
+      "peak_time_ms": {
+        "shape": [
+          1
+        ],
+        "dtype": "<i8",
+        "values": [
+          292
+        ]
+      },
+      "peak_importance": {
+        "shape": [
+          1
+        ],
+        "dtype": "<f8",
+        "values": [
+          4.670000000000002
+        ]
+      },
+      "bonferroni_threshold": {
+        "shape": [
+          1
+        ],
+        "dtype": "<f8",
+        "values": [
+          0.0002
+        ]
+      }
+    }
+  }
+}

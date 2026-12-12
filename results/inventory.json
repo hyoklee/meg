@@ -1,0 +1,631 @@
+{
+  "repo": "pnpl/MegNIST",
+  "total_files": 156,
+  "total_bytes": 63403431923,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 8873
+    },
+    {
+      "path": "README.md",
+      "size": 1637
+    },
+    {
+      "path": "dataset_description.json",
+      "size": 296
+    },
+    {
+      "path": "derivatives/models/best_model_seed43.pth",
+      "size": 313392065
+    },
+    {
+      "path": "derivatives/models/best_model_seed47.pth",
+      "size": 313392065
+    },
+    {
+      "path": "derivatives/neo/ct_sparse.fif",
+      "size": 26124
+    },
+    {
+      "path": "derivatives/neo/sensor_xyz.json",
+      "size": 20332
+    },
+    {
+      "path": "derivatives/neo/sss_cal.dat",
+      "size": 39756
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-1_task-MegNIST_run-1.csv",
+      "size": 141865
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-1_task-MegNIST_run-2.csv",
+      "size": 141497
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-1_task-MegNIST_run-3.csv",
+      "size": 153549
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-2_task-MegNIST_run-1.csv",
+      "size": 143153
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-2_task-MegNIST_run-2.csv",
+      "size": 141405
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-2_task-MegNIST_run-3.csv",
+      "size": 140669
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-3_task-MegNIST_run-1.csv",
+      "size": 141589
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-3_task-MegNIST_run-2.csv",
+      "size": 140301
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-3_task-MegNIST_run-3.csv",
+      "size": 140393
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-4_task-MegNIST_run-1.csv",
+      "size": 145269
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-4_task-MegNIST_run-2.csv",
+      "size": 141221
+    },
+    {
+      "path": "derivatives/preproc/headpos/sub-0_ses-4_task-MegNIST_run-3.csv",
+      "size": 140669
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-1_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1814528
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-1_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1853588
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-1_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1854868
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-2_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1907827
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-2_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1879619
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-2_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1946997
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-3_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1916553
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-3_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1969784
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-3_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 2345594
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-4_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1916891
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-4_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1861752
+    },
+    {
+      "path": "derivatives/preproc/report/sub-0_ses-4_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_meg.html",
+      "size": 1868252
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-1_bad_channels.json",
+      "size": 108
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312320944
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24412
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 520026955
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-1_proc-bads+headpos+sss_meg.fif",
+      "size": 2061162955
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-2_bad_channels.json",
+      "size": 108
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312320883
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24400
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 518040811
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-2_proc-bads+headpos+sss_meg.fif",
+      "size": 2053218811
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_bad_channels.json",
+      "size": 108
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312339219
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24400
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 561091227
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_proc-bads+headpos+sss_meg-1.fif",
+      "size": 85749715
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_proc-bads+headpos+sss_meg.fif",
+      "size": 2145918461
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-1_bad_channels.json",
+      "size": 78
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312321852
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24412
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 526228199
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-1_proc-bads+headpos+sss_meg.fif",
+      "size": 2085964199
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-2_bad_channels.json",
+      "size": 78
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312321591
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24400
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 519255615
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-2_proc-bads+headpos+sss_meg.fif",
+      "size": 2058075615
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-3_bad_channels.json",
+      "size": 138
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312321587
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24400
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 517263515
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-3_proc-bads+headpos+sss_meg.fif",
+      "size": 2050107515
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-1_bad_channels.json",
+      "size": 138
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312321616
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24412
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 518703563
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-1_proc-bads+headpos+sss_meg.fif",
+      "size": 2055867563
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-2_bad_channels.json",
+      "size": 108
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312321723
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24400
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 513738443
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-2_proc-bads+headpos+sss_meg.fif",
+      "size": 2036007443
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-3_bad_channels.json",
+      "size": 168
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312321543
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24400
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 513076211
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-3_proc-bads+headpos+sss_meg.fif",
+      "size": 2033359211
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-1_bad_channels.json",
+      "size": 198
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312321516
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24412
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 531613087
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-1_proc-bads+headpos+sss_meg.fif",
+      "size": 2107504087
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-2_bad_channels.json",
+      "size": 228
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312321135
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24400
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-2_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 517048015
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-2_proc-bads+headpos+sss_meg.fif",
+      "size": 2049247015
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-3_bad_channels.json",
+      "size": 228
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_epo.fif",
+      "size": 312321231
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_eve.fif",
+      "size": 24400
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-3_proc-bads+headpos+sss+notch+bp+ds_meg.fif",
+      "size": 515724047
+    },
+    {
+      "path": "derivatives/preproc/sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-3_proc-bads+headpos+sss_meg.fif",
+      "size": 2043951047
+    },
+    {
+      "path": "derivatives/serialised/test.h5",
+      "size": 306025562
+    },
+    {
+      "path": "derivatives/serialised/train.h5",
+      "size": 3060061562
+    },
+    {
+      "path": "derivatives/serialised/val.h5",
+      "size": 306025562
+    },
+    {
+      "path": "participants.json",
+      "size": 756
+    },
+    {
+      "path": "participants.tsv",
+      "size": 71
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_coordsystem.json",
+      "size": 2540
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-1_channels.tsv",
+      "size": 26815
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-1_events.tsv",
+      "size": 48799
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-1_meg.fif",
+      "size": 2005275036
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-1_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-2_channels.tsv",
+      "size": 26815
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-2_events.tsv",
+      "size": 48620
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-2_meg.fif",
+      "size": 1997546892
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-2_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_channels.tsv",
+      "size": 26815
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_events.tsv",
+      "size": 48697
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_split-01_meg.fif",
+      "size": 2145687248
+    },
+    {
+      "path": "sub-0/ses-1/meg/sub-0_ses-1_task-MegNIST_run-3_split-02_meg.fif",
+      "size": 25612970
+    },
+    {
+      "path": "sub-0/ses-1/sub-0_ses-1_scans.tsv",
+      "size": 199
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_coordsystem.json",
+      "size": 2460
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-1_channels.tsv",
+      "size": 26886
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-1_events.tsv",
+      "size": 48775
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-1_meg.fif",
+      "size": 2029572280
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-1_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-2_channels.tsv",
+      "size": 26886
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-2_events.tsv",
+      "size": 48622
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-2_meg.fif",
+      "size": 2002439696
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-2_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-3_channels.tsv",
+      "size": 26886
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-3_events.tsv",
+      "size": 48678
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-3_meg.fif",
+      "size": 1994687596
+    },
+    {
+      "path": "sub-0/ses-2/meg/sub-0_ses-2_task-MegNIST_run-3_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-2/sub-0_ses-2_scans.tsv",
+      "size": 138
+    },
+    {
+      "path": "sub-0/ses-3/meg/._sub-0_ses-3_task-MegNIST_run-2_events.tsv",
+      "size": 4096
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_coordsystem.json",
+      "size": 2460
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-1_channels.tsv",
+      "size": 26815
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-1_events.tsv",
+      "size": 48851
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-1_meg.fif",
+      "size": 2000123644
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-1_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-2_channels.tsv",
+      "size": 26815
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-2_events.tsv",
+      "size": 48631
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-2_meg.fif",
+      "size": 1980803524
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-2_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-3_channels.tsv",
+      "size": 26815
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-3_events.tsv",
+      "size": 48605
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-3_meg.fif",
+      "size": 1978227292
+    },
+    {
+      "path": "sub-0/ses-3/meg/sub-0_ses-3_task-MegNIST_run-3_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-3/sub-0_ses-3_scans.tsv",
+      "size": 138
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_coordsystem.json",
+      "size": 2526
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-1_channels.tsv",
+      "size": 26815
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-1_events.tsv",
+      "size": 48793
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-1_meg.fif",
+      "size": 2050356168
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-1_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-2_channels.tsv",
+      "size": 26815
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-2_events.tsv",
+      "size": 48652
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-2_meg.fif",
+      "size": 1993683096
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-2_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-3_channels.tsv",
+      "size": 26815
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-3_events.tsv",
+      "size": 48629
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-3_meg.fif",
+      "size": 1988531128
+    },
+    {
+      "path": "sub-0/ses-4/meg/sub-0_ses-4_task-MegNIST_run-3_meg.json",
+      "size": 760
+    },
+    {
+      "path": "sub-0/ses-4/sub-0_ses-4_scans.tsv",
+      "size": 138
+    }
+  ]
+}
